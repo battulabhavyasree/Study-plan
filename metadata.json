@@ -1,0 +1,5 @@
+{
+  "name": "AcePlan AI",
+  "description": "An intelligent study schedule generator that creates personalized timetables based on your current marks and target goals.",
+  "requestFramePermissions": []
+}
